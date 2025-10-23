@@ -47,7 +47,7 @@ Essas perguntas foram respondidas por meio de **tabelas dinâmicas** e **filtros
 
 ## 🖼️ Preview do Dashboard
 
-> `![Dashboard Xbox](Dashboard.png)`
+> ![Dashboard Xbox](Dashboard.png)
 
 ---
 
